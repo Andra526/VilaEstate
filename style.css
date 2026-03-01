@@ -1,0 +1,49 @@
+@import url('https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,600;1,400&family=Montserrat:wght@100;300;400;600&display=swap');
+
+:root {
+    --gold: #c5a358;
+    --dark: #0f0f0f;
+    --soft-white: #f4f4f4;
+}
+
+body { 
+    font-family: 'Montserrat', sans-serif; 
+    background-color: var(--dark); 
+    color: var(--soft-white);
+    scroll-behavior: smooth;
+    overflow-x: hidden;
+}
+
+h1, h2, h3, .font-serif { font-family: 'Cormorant Garamond', serif; }
+
+/* Utility Classes */
+.text-gold { color: var(--gold); }
+.bg-gold { background-color: var(--gold); }
+.border-gold { border-color: var(--gold); }
+
+.transition-soft { transition: all 0.5s cubic-bezier(0.4, 0, 0.2, 1); }
+
+/* Map Filter */
+.map-container iframe {
+    filter: grayscale(1) invert(0.9) contrast(1.2);
+}
+
+/* Mobile Menu */
+#mobile-menu.active {
+    opacity: 1;
+    pointer-events: auto;
+    transform: translateY(0);
+}
+
+/* FAQ Accordion */
+.faq-content {
+    max-height: 0;
+    overflow: hidden;
+    transition: max-height 0.3s ease-out;
+}
+.faq-item.active .faq-content {
+    max-height: 100px;
+}
+.faq-item.active i {
+    transform: rotate(45deg);
+}

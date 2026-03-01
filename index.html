@@ -1,0 +1,262 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ARCADIA PRIVATE VILLA | Luxury Escape</title>
+    
+    <script src="https://cdn.tailwindcss.com"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.2/ScrollTrigger.min.js"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <nav class="fixed w-full z-[100] transition-soft bg-black/80 backdrop-blur-md border-b border-white/5">
+        <div class="max-w-7xl mx-auto px-6 py-5 flex justify-between items-center">
+            <div class="text-2xl font-serif tracking-[0.3em] font-bold">ARCADIA<span class="text-gold">.</span></div>
+            
+            <div class="hidden md:flex space-x-10 text-[10px] uppercase tracking-[0.3em] items-center">
+                <a href="#about" class="hover:text-gold transition-soft">Story</a>
+                <a href="#villa-detail" class="hover:text-gold transition-soft">The Villa</a>
+                <a href="#amenities" class="hover:text-gold transition-soft">Amenities</a>
+                <a href="#reviews" class="hover:text-gold transition-soft">Reviews</a>
+                <a href="#location" class="hover:text-gold transition-soft">Location</a>
+                <a href="https://wa.me/6288220007296" class="bg-gold px-6 py-2 text-black font-bold hover:bg-white transition-soft">Book Your Stay</a>
+            </div>
+
+            <button id="menu-btn" class="md:hidden text-gold text-2xl focus:outline-none z-[110]">
+                <i class="fas fa-bars" id="menu-icon"></i>
+            </button>
+        </div>
+
+        <div id="mobile-menu" class="fixed inset-0 bg-black z-[105] flex flex-col items-center justify-center space-y-10 text-white opacity-0 pointer-events-none transform -translate-y-10 transition-all duration-500 md:hidden">
+            <a href="#about" class="mobile-link text-3xl font-serif italic hover:text-gold">The Story</a>
+            <a href="#villa-detail" class="mobile-link text-3xl font-serif italic hover:text-gold">The Villa</a>
+            <a href="#reviews" class="mobile-link text-3xl font-serif italic hover:text-gold">Reviews</a>
+            <a href="#location" class="mobile-link text-3xl font-serif italic hover:text-gold">Location</a>
+            <a href="https://wa.me/6288220007296" class="mobile-link bg-gold px-10 py-4 text-black font-bold text-sm uppercase tracking-widest">Reserve Now</a>
+        </div>
+    </nav>
+
+    <section class="relative h-screen flex items-center justify-center overflow-hidden">
+        <img src="https://images.unsplash.com/photo-1576013551627-0cc20b96c2a7?auto=format&fit=crop&w=1920&q=80" 
+             class="absolute inset-0 w-full h-full object-cover opacity-50 scale-105" id="hero-img">
+        <div class="relative z-10 text-center px-6">
+            <span class="text-gold uppercase tracking-[0.6em] text-xs mb-6 block" id="sub-title">Ultimate Private Sanctuary</span>
+            <h1 class="text-5xl md:text-8xl font-serif mb-8 leading-tight italic" id="main-title">Your Private<br>Paradise Awaits.</h1>
+            <div class="flex flex-col md:flex-row gap-4 justify-center mt-10">
+                <a href="#villa-detail" class="border border-white/20 px-10 py-4 hover:bg-white hover:text-black transition-soft uppercase text-[10px] tracking-widest">Explore the Space</a>
+            </div>
+        </div>
+    </section>
+
+    <section id="about" class="py-24 md:py-40 px-6 max-w-7xl mx-auto">
+        <div class="grid lg:grid-cols-12 gap-12 items-center">
+            <div class="lg:col-span-5" id="about-text">
+                <h4 class="text-gold uppercase tracking-[0.4em] text-[10px] mb-6">The Concept</h4>
+                <h2 class="text-4xl md:text-6xl font-serif mb-8 leading-tight italic">Seluruh Rumah,<br>Hanya Untuk Anda.</h2>
+                <p class="text-gray-400 leading-loose mb-8 font-light">
+                    Berbeda dengan resor ramai, Arcadia Private Villa menawarkan privasi total. Dibangun dengan konsep open-living, nikmati kebebasan sepenuhnya di lahan seluas 500m2 yang didedikasikan hanya untuk satu tamu istimewa.
+                </p>
+                <div class="grid grid-cols-2 gap-8 mt-10">
+                    <div class="border-l border-gold pl-6">
+                        <span class="block text-2xl font-serif text-gold">3 Bed</span>
+                        <span class="text-[9px] uppercase tracking-widest text-gray-500">Luxury Bedrooms</span>
+                    </div>
+                    <div class="border-l border-gold pl-6">
+                        <span class="block text-2xl font-serif text-gold">Private</span>
+                        <span class="text-[9px] uppercase tracking-widest text-gray-500">Infinity Pool</span>
+                    </div>
+                </div>
+            </div>
+            <div class="lg:col-span-7 relative" id="about-gallery">
+                <div class="grid grid-cols-2 gap-4">
+                    <img src="https://images.unsplash.com/photo-1582268611958-ebfd161ef9cf?auto=format&fit=crop&w=600&q=80" class="w-full h-80 object-cover mt-12 rounded-sm grayscale hover:grayscale-0 transition-soft">
+                    <img src="https://images.unsplash.com/photo-1613490493576-7fde63acd811?auto=format&fit=crop&w=600&q=80" class="w-full h-80 object-cover rounded-sm grayscale hover:grayscale-0 transition-soft">
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="villa-detail" class="bg-[#0a0a0a] py-24 px-6">
+        <div class="max-w-7xl mx-auto mb-20 text-center">
+            <h2 class="text-4xl md:text-6xl font-serif mb-4">The Space</h2>
+            <p class="text-gray-500 uppercase tracking-widest text-[10px]">Setiap sudut dirancang untuk kenyamanan maksimal</p>
+            <div class="w-20 h-[1px] bg-gold mx-auto mt-6"></div>
+        </div>
+        <div class="max-w-7xl mx-auto grid md:grid-cols-3 gap-12">
+            <div class="group">
+                <div class="overflow-hidden aspect-[3/4] mb-6"><img src="https://images.unsplash.com/photo-1560185007-cde436f6a4d0?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover group-hover:scale-110 transition-soft duration-1000"></div>
+                <h3 class="text-2xl font-serif italic mb-2">Master Suite</h3>
+                <p class="text-[10px] tracking-[0.3em] text-gold uppercase">King Bed • En-suite Marble Bath</p>
+            </div>
+            <div class="group">
+                <div class="overflow-hidden aspect-[3/4] mb-6"><img src="https://images.unsplash.com/photo-1520250497591-112f2f40a3f4?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover group-hover:scale-110 transition-soft duration-1000"></div>
+                <h3 class="text-2xl font-serif italic mb-2">Living Area</h3>
+                <p class="text-[10px] tracking-[0.3em] text-gold uppercase">Open Concept • Jungle View</p>
+            </div>
+            <div class="group">
+                <div class="overflow-hidden aspect-[3/4] mb-6"><img src="https://images.unsplash.com/photo-1542314831-068cd1dbfeeb?auto=format&fit=crop&w=800&q=80" class="w-full h-full object-cover group-hover:scale-110 transition-soft duration-1000"></div>
+                <h3 class="text-2xl font-serif italic mb-2">Sun Deck</h3>
+                <p class="text-[10px] tracking-[0.3em] text-gold uppercase">Infinity Pool • Sunbeds</p>
+            </div>
+        </div>
+    </section>
+
+    <section id="amenities" class="py-24 px-6 bg-black">
+        <div class="max-w-7xl mx-auto">
+            <h2 class="text-4xl font-serif mb-16 text-center italic">Premium Amenities</h2>
+            <div class="grid lg:grid-cols-3 gap-16">
+                <div class="space-y-8">
+                    <h3 class="text-gold font-serif text-2xl italic">Rest & Sanctuary</h3>
+                    <div class="flex items-start gap-4">
+                        <i class="fas fa-bed text-gold mt-1"></i>
+                        <div>
+                            <p class="text-xs uppercase tracking-widest mb-1">King Koil® Mattress</p>
+                            <p class="text-[10px] text-gray-500 leading-relaxed">Linen sutra organik untuk tidur maksimal.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <i class="fas fa-bath text-gold mt-1"></i>
+                        <div>
+                            <p class="text-xs uppercase tracking-widest mb-1">Semi-Open Bath</p>
+                            <p class="text-[10px] text-gray-500 leading-relaxed">Rain shower & standing bathtub mewah.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="space-y-8">
+                    <h3 class="text-gold font-serif text-2xl italic">Lifestyle & Tech</h3>
+                    <div class="flex items-start gap-4">
+                        <i class="fas fa-wifi text-gold mt-1"></i>
+                        <div>
+                            <p class="text-xs uppercase tracking-widest mb-1">Starlink® Speed</p>
+                            <p class="text-[10px] text-gray-500 leading-relaxed">Koneksi internet satelit ultra cepat.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <i class="fas fa-tv text-gold mt-1"></i>
+                        <div>
+                            <p class="text-xs uppercase tracking-widest mb-1">Smart Entertainment</p>
+                            <p class="text-[10px] text-gray-500 leading-relaxed">Netflix, Disney+, & Sonos Sound System.</p>
+                        </div>
+                    </div>
+                </div>
+                <div class="space-y-8">
+                    <h3 class="text-gold font-serif text-2xl italic">Culinary</h3>
+                    <div class="flex items-start gap-4">
+                        <i class="fas fa-fire-burner text-gold mt-1"></i>
+                        <div>
+                            <p class="text-xs uppercase tracking-widest mb-1">Gourmet Kitchen</p>
+                            <p class="text-[10px] text-gray-500 leading-relaxed">Peralatan masak lengkap & oven profesional.</p>
+                        </div>
+                    </div>
+                    <div class="flex items-start gap-4">
+                        <i class="fas fa-coffee text-gold mt-1"></i>
+                        <div>
+                            <p class="text-xs uppercase tracking-widest mb-1">Nespresso® Corner</p>
+                            <p class="text-[10px] text-gray-500 leading-relaxed">Kopi artisan tersedia setiap pagi.</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="reviews" class="py-24 px-6 bg-[#0a0a0a]">
+        <div class="max-w-7xl mx-auto">
+            <div class="text-center mb-16">
+                <h4 class="text-gold uppercase tracking-[0.4em] text-[10px] mb-4">Guest Experience</h4>
+                <h2 class="text-4xl md:text-5xl font-serif italic">Voices of Arcadia</h2>
+                <div class="w-16 h-[1px] bg-gold/50 mx-auto mt-6"></div>
+            </div>
+
+            <div class="grid md:grid-cols-3 gap-8">
+                <div class="bg-white/5 p-10 border border-white/5 relative group hover:border-gold/30 transition-soft">
+                    <i class="fas fa-quote-left text-gold/20 text-4xl absolute top-6 left-6"></i>
+                    <div class="relative z-10">
+                        <div class="flex text-gold text-[8px] mb-6 space-x-1">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="text-gray-300 italic leading-loose text-sm mb-8">
+                            "Pengalaman menginap terbaik di Ubud. Privasi yang diberikan benar-benar luar biasa. Kami merasa seperti memiliki surga sendiri."
+                        </p>
+                        <p class="text-xs uppercase tracking-[0.2em] font-bold">Sarah Jenkins</p>
+                        <p class="text-[9px] text-gray-500 uppercase tracking-widest mt-1">Australia • Jan 2026</p>
+                    </div>
+                </div>
+                <div class="bg-white/5 p-10 border border-white/5 relative group hover:border-gold/30 transition-soft">
+                    <i class="fas fa-quote-left text-gold/20 text-4xl absolute top-6 left-6"></i>
+                    <div class="relative z-10">
+                        <div class="flex text-gold text-[8px] mb-6 space-x-1">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="text-gray-300 italic leading-loose text-sm mb-8">
+                            "Sangat suka dengan desain open-living nya. Internetnya sangat cepat, sangat cocok bagi saya yang bekerja secara remote."
+                        </p>
+                        <p class="text-xs uppercase tracking-[0.2em] font-bold">Budi Santoso</p>
+                        <p class="text-[9px] text-gray-500 uppercase tracking-widest mt-1">Indonesia • Des 2025</p>
+                    </div>
+                </div>
+                <div class="bg-white/5 p-10 border border-white/5 relative group hover:border-gold/30 transition-soft">
+                    <i class="fas fa-quote-left text-gold/20 text-4xl absolute top-6 left-6"></i>
+                    <div class="relative z-10">
+                        <div class="flex text-gold text-[8px] mb-6 space-x-1">
+                            <i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i><i class="fas fa-star"></i>
+                        </div>
+                        <p class="text-gray-300 italic leading-loose text-sm mb-8">
+                            "Floating breakfast di infinity pool adalah highlight dari perjalanan kami. Staf sangat ramah dan menghargai privasi."
+                        </p>
+                        <p class="text-xs uppercase tracking-[0.2em] font-bold">Michael Chen</p>
+                        <p class="text-[9px] text-gray-500 uppercase tracking-widest mt-1">Singapore • Feb 2026</p>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section id="location" class="py-24 md:py-40 px-6 max-w-7xl mx-auto">
+        <div class="grid lg:grid-cols-2 gap-20 items-center">
+            <div class="order-2 lg:order-1 map-container h-[400px] w-full rounded-sm overflow-hidden shadow-2xl border border-white/5">
+                <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d15783.56846132049!2d115.25381830000001!3d-8.50854655!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x2dd23d739f22bf13%3A0x5030bfb17c18090!2sUbud%2C%20Gianyar%20Regency%2C%20Bali!5e0!3m2!1sen!2sid!4v1700000000000!5m2!1sen!2sid" width="100%" height="100%" style="border:0;" allowfullscreen="" loading="lazy"></iframe>
+            </div>
+            <div class="order-1 lg:order-2">
+                <h4 class="text-gold uppercase tracking-[0.4em] text-[10px] mb-6">The Location</h4>
+                <h2 class="text-4xl font-serif mb-8 italic">Tersembunyi Namun Dekat.</h2>
+                <p class="text-gray-400 mb-10 text-sm leading-relaxed">
+                    Hanya 10 menit berkendara dari pusat Ubud, namun cukup jauh untuk tidak mendengar suara klakson kendaraan. Ketenangan sejati ada di sini.
+                </p>
+                <a href="https://maps.google.com" target="_blank" class="inline-block border-b border-gold text-gold text-[10px] uppercase tracking-widest pb-2 hover:text-white hover:border-white transition-soft">Buka di Google Maps</a>
+            </div>
+        </div>
+    </section>
+
+    <section class="py-24 px-6 max-w-3xl mx-auto">
+        <h2 class="text-3xl font-serif mb-12 italic text-center">Your Questions</h2>
+        <div class="space-y-6">
+            <div class="faq-item border-b border-white/10 pb-4 cursor-pointer">
+                <div class="flex justify-between items-center"><span class="text-[10px] uppercase tracking-widest">Apakah villa ini disewakan secara privat?</span><i class="fas fa-plus text-[10px] text-gold transition-transform"></i></div>
+                <div class="faq-content mt-4"><p class="text-xs text-gray-500">Ya, Anda menyewa seluruh area villa secara eksklusif. Tidak ada tamu lain.</p></div>
+            </div>
+            <div class="faq-item border-b border-white/10 pb-4 cursor-pointer">
+                <div class="flex justify-between items-center"><span class="text-[10px] uppercase tracking-widest">Kapasitas Maksimal</span><i class="fas fa-plus text-[10px] text-gold transition-transform"></i></div>
+                <div class="faq-content mt-4"><p class="text-xs text-gray-500">Villa ini dapat menampung maksimal 6 orang dewasa dengan tempat tidur yang tersedia.</p></div>
+            </div>
+        </div>
+    </section>
+
+    <footer class="py-20 border-t border-white/10 text-center">
+        <div class="text-2xl font-serif tracking-[0.5em] mb-10">ARCADIA</div>
+        <p class="text-[9px] uppercase tracking-[0.4em] text-gray-600">© 2026 Arcadia Private Villa Bali</p>
+    </footer>
+
+    <a href="https://wa.me/6288220007296" class="fixed bottom-8 right-8 z-[200] bg-gold text-black w-16 h-16 rounded-full flex items-center justify-center shadow-2xl hover:scale-110 transition-soft group">
+       <i class="fab fa-whatsapp text-2xl"></i>
+       <span class="absolute right-20 bg-black/80 px-4 py-2 rounded-md text-[10px] opacity-0 group-hover:opacity-100 transition-soft whitespace-nowrap text-white uppercase tracking-widest">Chat with Host</span>
+    </a>
+
+    <script src="script.js"></script>
+</body>
+</html>
